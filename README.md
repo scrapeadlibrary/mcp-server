@@ -4,6 +4,8 @@
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/scrapeadlibrary/mcp-server)
 
+[![scrapeadlibrary/mcp-server MCP server](https://glama.ai/mcp/servers/scrapeadlibrary/mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/scrapeadlibrary/mcp-server)
+
 An [MCP](https://modelcontextprotocol.io) server that lets AI assistants (Claude Desktop, Claude
 Code, Cursor, Cline...) search the public Meta Ad Library (Facebook, Instagram, Messenger, Audience
 Network, Threads) through the [ScrapeAdLibrary](https://scrapeadlibrary.com) API: competitor ads, creatives,
